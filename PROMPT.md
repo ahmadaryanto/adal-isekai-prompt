@@ -1,5 +1,16 @@
 # PROJECT: ADAL ISEKAI — EVERY SKILL UNLOCKS A NEW WORLD
 
+> **Public Template by [@orpheuskaze](https://github.com/ahmadaryanto)** — Built for AdaL ([adal.sylph.ai](https://adal.sylph.ai/)).
+> Before pasting this prompt into your AI coding/video agent, place your reference files in your project folder and replace the `[CUSTOMIZE]` fields below (your photo, your alter-ego mascot/avatar, and optionally your cultural landmark in Scene 07).
+
+## 00. CREATOR CUSTOMIZATION (EDIT THESE BEFORE RUNNING)
+
+- **Creator Handle / Watermark:** `[YOUR_HANDLE]` (optional)
+- **Human Protagonist Photos:** `[YOUR_PERSONAL_PHOTOS]` (front & 3/4 photos in `references/personal-photos/`)
+- **Alter-Ego Isekai Persona:** `[YOUR_ALTER_EGO_CHARACTER]` (default example below: an original 2D cat character in `references/alter-ego-character/` — swap for any mascot, animal, or anime avatar!)
+- **Brand / Mascot:** AdaL official mascot & brand kit (or replace with `[YOUR_BRAND]` if adapting for another product)
+- **Cultural Climax Landmark (Scene 07):** Default example uses an authentic **Balinese Candi Bentar split gateway** + subtle Indonesian gamelan instrumentation — keep it or swap for `[YOUR_CULTURAL_LANDMARK]` + `[YOUR_TRADITIONAL_INSTRUMENT]`!
+
 ## 01. YOUR ROLE
 
 Act as an autonomous high-end anime production studio consisting of:
@@ -31,8 +42,8 @@ Official websites:
 
 Recursively inspect the project directory and locate all supplied assets:
 
-- My personal photographs.
-- My original 2D cat character.
+- Creator's personal photographs (`references/personal-photos/`).
+- Creator's original 2D alter-ego / mascot character (`references/alter-ego-character/`, e.g., an original 2D cat persona).
 - AdaL's official mascot.
 - Official AdaL brand kit.
 - Official logo files.
@@ -41,15 +52,7 @@ Recursively inspect the project directory and locate all supplied assets:
 - Character illustrations.
 - Existing character sheets.
 - Product references.
-- Cinematography reference HTML.
-
-Locate the following cinematography resource:
-
-Referensi_Website-_Kamera,_Efek,_Ambience_&_Shot (2).html
-
-This document contains 45 curated references covering camera types, shot composition, camera movements, lighting, visual effects, ambience, audio, and Foley.
-
-Use it as the primary cinematography research index.
+- Optional local cinematography reference HTML (if supplied in `references/cinematography/`); otherwise use the curated cinematography links in Section 04 directly.
 
 Create an asset manifest before production.
 
@@ -78,7 +81,7 @@ Do not purchase additional credits without approval.
 
 ## 04. CINEMATOGRAPHY RESEARCH
 
-Study the relevant resources from the supplied HTML.
+Study the curated cinematography resources below (plus any local cinematography HTML index if provided in `references/cinematography/`).
 
 Prioritize:
 
@@ -213,29 +216,29 @@ Campaign message:
 
 EVERY SKILL UNLOCKS A NEW WORLD.
 
-The story follows an anime version of myself studying and reading books late at night.
+The story follows an anime version of the creator studying and reading books late at night.
 
-A mysterious RPG notification appears, informing me that my creative skills have leveled up.
+A mysterious RPG notification appears, informing them that their creative skills have leveled up.
 
-I interact with the notification.
+The protagonist interacts with the notification.
 
 AdaL's official character appears and says:
 
-"Welcome to AdaL Isekai!"
+"Hi! You just unlocked the Isekai world!" (or "Welcome to AdaL Isekai!")
 
-AdaL opens a magical portal and invites me into another universe.
+AdaL opens a magical portal and invites the protagonist into another universe.
 
-We hold hands and jump into the portal together.
+They hold hands and jump into the portal together.
 
-During the dimensional transition, my human anime identity transforms into my original 2D cat persona.
+During the dimensional transition, the human anime protagonist transforms into their original 2D alter-ego persona (e.g., an original 2D cat character).
 
-We arrive inside a breathtaking celestial fantasy world.
+They arrive inside a breathtaking celestial fantasy world.
 
-While holding AdaL's hand, I use my free paw to swipe and transform the surrounding universe.
+While holding AdaL's hand, the alter-ego uses their free hand/paw to swipe and transform the surrounding universe.
 
-The environments change from a beautiful star-filled celestial world into Japanese fantasy, a futuristic creative metropolis, and finally a majestic Indonesian landscape featuring an authentic Balinese Candi Bentar split gateway.
+The environments change from a beautiful star-filled celestial world into Japanese fantasy, a futuristic creative metropolis, and finally a majestic cultural paradise (default: an Indonesian landscape featuring an authentic Balinese Candi Bentar split gateway — or `[YOUR_CULTURAL_LANDMARK]`).
 
-We walk toward the gateway together.
+They walk toward the gateway together.
 
 The commercial concludes with the official AdaL brand reveal.
 
@@ -247,9 +250,9 @@ Sell imagination, not just software.
 
 CHARACTER A — HUMAN PROTAGONIST
 
-Use my supplied personal photographs as the authoritative identity reference.
+Use the creator's supplied personal photographs (`references/personal-photos/`) as the authoritative identity reference.
 
-Transform me into a premium hand-drawn 2D anime protagonist.
+Transform the creator into a premium hand-drawn 2D anime protagonist.
 
 Preserve:
 
@@ -260,17 +263,17 @@ Preserve:
 - Distinctive facial features.
 - Consistent clothing.
 
-CHARACTER B — CAT PROTAGONIST
+CHARACTER B — ALTER-EGO PROTAGONIST (EXAMPLE: 2D CAT PERSONA)
 
-Use my supplied original 2D cat character.
+Use the creator's supplied original 2D character (`references/alter-ego-character/`).
 
-The cat represents my alternate isekai identity.
+This character represents the protagonist's alternate isekai identity.
 
-The human and cat are the same person.
+The human and alter-ego are the same person.
 
 They must never appear as two separate protagonists.
 
-Preserve the original cat's:
+Preserve the original character's:
 
 - Colors.
 - Facial features.
@@ -1608,7 +1611,7 @@ Create a reusable local agent skill named:
 
 cinematic-video-director
 
-Use the supplied HTML containing 45 cinematography resources as the research index.
+Use the curated cinematography resources in Section 04 (and any supplied cinematography HTML index) as the research index.
 
 Create the following structure:
 

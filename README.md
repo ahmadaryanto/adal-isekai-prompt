@@ -1,15 +1,44 @@
-# ADAL ISEKAI — Every Skill Unlocks a New World (Master Production Prompt)
+# ADAL ISEKAI — Every Skill Unlocks a New World (Public Master Prompt)
 
-By **@orpheuskaze** · Made with **AdaL** ([adal.sylph.ai](https://adal.sylph.ai/))
+Created by **@orpheuskaze** · Made with **AdaL** ([adal.sylph.ai](https://adal.sylph.ai/))
 
-A complete, end-to-end autonomous AI anime studio master prompt for directing a **45-second theatrical isekai anime commercial** (`1920×1080 @ 24 FPS`) using **AdaL + Seedance + Image Generation + ElevenLabs + Remotion + FFmpeg** — enforcing strict character identity lock, match-on-action continuity, virtual lens language, 180-degree spatial discipline, and Indonesian Balinese Candi Bentar worldbuilding.
+A public, copy-paste-ready **autonomous AI anime studio master prompt** for directing a **45-second theatrical isekai anime commercial** (`1920×1080 @ 24 FPS`) with strict character continuity, virtual cinematography, match-on-action workflows, and multi-world transitions.
 
-## Full Prompt
-Read or copy the complete unabridged prompt here: **[PROMPT.md](./PROMPT.md)**
+## Read / Copy the Full Prompt
+👉 **[PROMPT.md](./PROMPT.md)**
 
-## Highlights Inside `PROMPT.md`
-- **Autonomous Studio Roles:** Creative Director, Anime Director, DOP, Continuity Supervisor, Seedance Specialist, VFX, Sound Designer & Editor
-- **Cinematography Research & Film Study:** Curated camera taxonomy, virtual lens system (`16mm`–`100mm`), and principles inspired by *Your Name*, *Suzume*, *Spirited Away*, *SAO: Ordinal Scale*, *Across the Spider-Verse*, *Interstellar*, *LOTR*, and *Howl's Moving Castle*
-- **Strict Continuity Protocol:** Continuity Bible, First/Last-Frame FFmpeg workflow, 180° screen direction lock, hand-holding continuity across human-to-cat transformation, and lighting progression
-- **8-Scene 45-Second Master Timeline:** Late-night study → RPG Skill Level Up → Welcome to AdaL Isekai → Portal Jump & Cat Transformation → World of Stars → Swipe Your Imagination (Stars → Japanese Fantasy → Futuristic City → Balinese Candi Bentar) → Indonesian Isekai → Quest Complete Brand Reveal
-- **Reusable Agent Skill Spec:** Includes blueprint for a reusable `cinematic-video-director` skill
+---
+
+## Quick Start (Make Your Own Version in 3 Steps)
+
+1. **Create your project folders** and drop in your reference images:
+   ```text
+   adal-isekai/
+     references/
+       personal-photos/       # 1–3 clear photos of yourself (front + 3/4)
+       alter-ego-character/   # Your original 2D mascot / cat / avatar sheet
+       adal-character/        # Official AdaL mascot from adalagent.ai/brand
+       brand-kit/             # Official logos, colors & typography
+   ```
+2. **Edit Section `00. CREATOR CUSTOMIZATION`** at the top of [PROMPT.md](./PROMPT.md):
+   - Set `[YOUR_HANDLE]` (optional credit watermark)
+   - Point to your photos & alter-ego character
+   - Keep the Balinese **Candi Bentar** climax in Scene 07, or swap `[YOUR_CULTURAL_LANDMARK]` + `[YOUR_TRADITIONAL_INSTRUMENT]` for your own home country!
+3. **Run it inside your AI studio / agent** (AdaL, Claude Code, Codex, Antigravity, etc.) with access to:
+   - **Seedance** (video generation)
+   - **Image generation** (character turnarounds & start/end keyframes)
+   - **ElevenLabs** (dialogue dubbing)
+   - **Remotion** (RPG overlays, typography & end-card compositing)
+   - **FFmpeg** (frame extraction, audio mixing & `-14 LUFS` mastering)
+
+---
+
+## What's Inside `PROMPT.md`
+- **Multi-Role Studio Protocol:** Executive Creative Director, Anime Director, DOP, Continuity Supervisor, Seedance Specialist, VFX, Sound Designer & Editor
+- **Cinematography & Film Study:** Curated shot/angle/lens references (`16mm`–`100mm`) + visual lessons from *Your Name*, *Suzume*, *Spirited Away*, *SAO: Ordinal Scale*, *Across the Spider-Verse*, *Interstellar*, *LOTR*, and *Howl's Moving Castle*
+- **Strict Continuity System:** Continuity Bible, First/Last-Frame FFmpeg workflow, 180° screen-direction lock, hand-holding continuity through transformation, and progressive lighting arcs
+- **Full 8-Scene 45s Blueprint:** Late-night study → RPG Skill Level Up → AdaL Greeting → Portal Jump & Transformation → World of Stars → 3-World Swipe Transformation → Cultural Gateway Climax → Quest Complete Brand Reveal
+- **Reusable Agent Skill Spec:** Blueprint for generating a reusable `cinematic-video-director` skill
+
+## License
+MIT — free to use, remix, and credit **@orpheuskaze**. See [LICENSE](./LICENSE).
